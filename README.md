@@ -7,6 +7,7 @@ React components and themes for video-first websites. Built with Tailwind CSS v4
 | Piece | Type | What it does |
 | --- | --- | --- |
 | [Reel Hero](registry/reel-hero) | Component | A looping video that expands into a full-window player with sound |
+| [Grade Compare](registry/grade-compare) | Component | A before and after with two synced videos and a draggable divider |
 | [Edit Suite](themes/edit-suite/theme.css) | Theme | Neutral greys and one amber accent, light and dark |
 
 ## Use a piece
@@ -28,4 +29,4 @@ npm run dev
 
 ## License
 
-[MIT](LICENSE). The sample reel in `public/media` was generated with code for this repository and has the same license.
+[MIT](LICENSE). The sample videos in `public/media` were generated with code for this repository and have the same license.
