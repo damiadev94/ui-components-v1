@@ -1,12 +1,14 @@
 import * as React from "react"
 import { createRoot } from "react-dom/client"
 import "./globals.css"
+import GradeCompareDemo from "../registry/grade-compare/grade-compare.demo"
 import ReelHeroDemo from "../registry/reel-hero/reel-hero.demo"
 import { ThemeSheet } from "./theme-sheet"
 
 // Add each new piece here to preview it.
 const pages: Record<string, { name: string; Page: React.ComponentType }> = {
   "reel-hero": { name: "Reel Hero", Page: ReelHeroDemo },
+  "grade-compare": { name: "Grade Compare", Page: GradeCompareDemo },
   theme: { name: "Theme", Page: ThemeSheet },
 }
 

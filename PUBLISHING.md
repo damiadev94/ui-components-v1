@@ -34,6 +34,20 @@ Publicado, queda en tu perfil. Para pedir que lo destaquen en el catálogo:
 21st submit reel-hero
 ```
 
+## Grade Compare
+
+```bash
+21st publish registry/grade-compare/grade-compare.tsx \
+  --description "Before and after slider for video. Two clips play in sync while you drag the divider: log against grade, plate against VFX. With scrubber, keyboard and touch support. For colorists, VFX artists and studios." \
+  --tags video,comparison,slider,portfolio
+```
+
+Revisá la portada igual que con Reel Hero. La alternativa es `docs/grade-compare.jpg`. Para el catálogo:
+
+```bash
+21st submit grade-compare
+```
+
 ## Edit Suite
 
 ```bash
@@ -55,3 +69,4 @@ Un push a GitHub no actualiza 21st.dev. Buscá el id con `21st components` y vol
 | Nombre del componente | La función exportada `ReelHero` y la carpeta. En 21st.dev también podés usar `--name` y `--slug` |
 | Nombre del tema | `--name` al publicar y la carpeta en `themes/` |
 | Reel de muestra | `reel.mp4`, `reel-loop.mp4` y `reel-poster.jpg` en `public/media`, más los tiempos de `chapters` en la demo |
+| Clip del comparador | `grade-before.mp4`, `grade-after.mp4` y sus `.jpg` en `public/media`. Los dos con la misma duración y cuadros por segundo |
